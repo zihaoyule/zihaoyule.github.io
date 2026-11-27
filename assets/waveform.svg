@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260">
-  <title>波形装饰条</title>
-  <desc>三十二根珊瑚色与琥珀色的圆角竖条，像一段音乐波形</desc>
+  <title>Waveform strip</title>
+  <desc>Thirty-two coral and amber rounded bars, like a track playing</desc>
   <rect width="1200" height="260" fill="#14090C"/>
   <g>
     <rect x="8" y="110" width="18" height="40" rx="9" fill="#F0B357"/>

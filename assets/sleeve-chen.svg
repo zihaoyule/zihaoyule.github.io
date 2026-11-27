@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
-  <title>陈奕迅的唱片封面</title>
-  <desc>浅粉色底上一个陈字和两个同心圆环</desc>
+  <title>Sleeve for Eason Chan</title>
+  <desc>Blush base with the initials EC and two concentric rings</desc>
   <rect width="600" height="600" fill="#D8A3A8"/>
   <circle cx="500" cy="120" r="180" fill="#FFFFFF" opacity="0.22"/>
   <circle cx="300" cy="300" r="126" fill="none" stroke="#2B1816" stroke-opacity="0.45" stroke-width="8"/>
   <circle cx="300" cy="300" r="86" fill="#B57F85"/>
   <circle cx="300" cy="300" r="10" fill="#E0574A"/>
-  <text x="300" y="470" text-anchor="middle" fill="#2B1816" fill-opacity="0.85" font-family="Georgia, SimSun, serif" font-size="96" font-weight="700">陈</text>
-  <text x="300" y="530" text-anchor="middle" fill="#2B1816" font-family="SimSun, serif" font-size="26" letter-spacing="6">粤语流行</text>
+  <text x="300" y="470" text-anchor="middle" fill="#2B1816" fill-opacity="0.85" font-family="Georgia, serif" font-size="96" font-weight="700">EC</text>
+  <text x="300" y="530" text-anchor="middle" fill="#2B1816" font-family="Georgia, serif" font-size="26" letter-spacing="6">Cantopop</text>
 </svg>

@@ -1,9 +1,9 @@
 /* ============================================================
-   午夜唱片 · 全站唯一外部样式表
-   只使用 CSS3，无任何 JavaScript 依赖
+   Midnight Vinyl - the single external stylesheet for the site
+   CSS only, no JavaScript anywhere
    ============================================================ */
 
-/* ---------- 调色板与字体（深色 · 默认） ---------- */
+/* ---------- Palette and type (dark - default) ---------- */
 :root {
   color-scheme: dark;
   --ink: #14090C;
@@ -22,7 +22,7 @@
   --focus-ring: #F0B357;
 }
 
-/* ---------- 浅色偏好 ---------- */
+/* ---------- Light preference ---------- */
 @media (prefers-color-scheme: light) {
   :root {
     color-scheme: light;
@@ -43,7 +43,7 @@
   }
 }
 
-/* ---------- 基础 ---------- */
+/* ---------- Base ---------- */
 * {
   margin: 0;
   padding: 0;
@@ -51,8 +51,7 @@
 }
 
 body {
-  font-family: Inter, "PingFang SC", "Microsoft YaHei", "Noto Sans SC",
-    system-ui, "Segoe UI", sans-serif;
+  font-family: Inter, system-ui, "Segoe UI", Arial, sans-serif;
   font-size: 1.0625rem;
   line-height: 1.7;
   color: var(--text);
@@ -112,7 +111,7 @@ img {
   padding-inline: 1.25rem;
 }
 
-/* ---------- 跳转链接 ---------- */
+/* ---------- Skip link ---------- */
 .skip-link {
   position: absolute;
   top: -4rem;
@@ -130,7 +129,7 @@ img {
   top: 0;
 }
 
-/* ---------- 页头与导航 ---------- */
+/* ---------- Header and navigation ---------- */
 .site-header {
   position: sticky;
   top: 0;
@@ -183,7 +182,7 @@ img {
   border-bottom-color: var(--accent-2);
 }
 
-/* ---------- 首屏 ---------- */
+/* ---------- Hero ---------- */
 .hero {
   padding-block: clamp(3rem, 7vw, 5.5rem);
   border-bottom: 1px solid var(--line);
@@ -255,7 +254,7 @@ img {
   border-radius: 50%;
 }
 
-/* ---------- 内容分区 ---------- */
+/* ---------- Sections ---------- */
 .section {
   padding-block: clamp(2.5rem, 6vw, 4rem);
 }
@@ -274,7 +273,7 @@ img {
   margin-bottom: 1.5rem;
 }
 
-/* ---------- 卡片 ---------- */
+/* ---------- Cards ---------- */
 .cards {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -296,7 +295,7 @@ img {
   margin-top: 0.75rem;
 }
 
-/* ---------- 表格 ---------- */
+/* ---------- Tables ---------- */
 .table-scroll {
   overflow-x: auto;
   border: 1px solid var(--line);
@@ -352,7 +351,7 @@ tr:target {
   outline-offset: -2px;
 }
 
-/* ---------- 歌手列表 ---------- */
+/* ---------- Singer list ---------- */
 .singer-grid {
   display: grid;
   gap: 1.75rem;
@@ -410,7 +409,7 @@ tr:target {
   color: var(--muted);
 }
 
-/* ---------- 波形装饰 ---------- */
+/* ---------- Waveform ---------- */
 .waveform {
   display: block;
   width: 100%;
@@ -420,7 +419,7 @@ tr:target {
   border-radius: 0.75rem;
 }
 
-/* ---------- 表单 ---------- */
+/* ---------- Form ---------- */
 .form {
   background-color: var(--surface);
   border: 1px solid var(--line);
@@ -505,7 +504,7 @@ button[type="reset"]:hover {
   color: var(--on-accent);
 }
 
-/* ---------- 说明面板 ---------- */
+/* ---------- Panels ---------- */
 .panel-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -531,7 +530,7 @@ button[type="reset"]:hover {
   margin-top: 0.45rem;
 }
 
-/* ---------- 页脚 ---------- */
+/* ---------- Footer ---------- */
 .site-footer {
   background-color: var(--surface);
   border-top: 1px solid var(--line);
@@ -555,7 +554,7 @@ button[type="reset"]:hover {
   gap: 0.4rem 1.25rem;
 }
 
-/* ---------- 响应式断点一：940px ---------- */
+/* ---------- Breakpoint one: 940px ---------- */
 @media (max-width: 940px) {
   .hero-grid {
     grid-template-columns: 1fr;
@@ -583,7 +582,7 @@ button[type="reset"]:hover {
   }
 }
 
-/* ---------- 响应式断点二：680px ---------- */
+/* ---------- Breakpoint two: 680px ---------- */
 @media (max-width: 680px) {
   .header-inner {
     flex-direction: column;
@@ -619,7 +618,7 @@ button[type="reset"]:hover {
   }
 }
 
-/* ---------- 动效偏好 ---------- */
+/* ---------- Motion preference ---------- */
 @media (prefers-reduced-motion: no-preference) {
   html {
     scroll-behavior: smooth;

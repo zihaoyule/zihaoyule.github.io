@@ -1,22 +1,22 @@
-# 午夜唱片 · zihaoyule.github.io
+# Midnight Vinyl · zihaoyule.github.io
 
-只用 HTML + CSS 手写的三页个人音乐收藏网站，没有一行 JavaScript。
+A three-page personal music collection site, hand-written in HTML and CSS with zero JavaScript.
 
-## 文件结构
+## File structure
 
-- `index.html` - 首页：首屏黑胶插画、三个入口卡片、收藏速览表
-- `singers.html` - 五位歌手：每人一张唱片封面、代表曲目、朋友荐歌表
-- `tracks.html` - 曲目总表：20 首曲目、投稿表单、收听守则
-- `css/style.css` - 全部样式（调色板、响应式、可访问性）
-- `assets/` - 手写的 SVG 插图
+- `index.html` - Home: hero vinyl illustration, three entry cards, collection overview table
+- `singers.html` - Five Singers: one sleeve per singer, representative tracks, friends' table
+- `tracks.html` - Track Index: all 20 tracks, submission form, listening rules
+- `css/style.css` - All styling (palette, responsive layout, accessibility)
+- `assets/` - Hand-written SVG illustrations
 
-## 发布到 GitHub Pages
+## Publishing to GitHub Pages
 
-1. 把代码推到 `main` 分支（仓库名 `zihaoyule.github.io`，Public）。
-2. 打开仓库 Settings -> Pages，在 "Deploy from a branch" 下选择 `main` 分支和 `/ (root)` 目录，点击 Save。
-3. 等一两分钟后访问 `https://zihaoyule.github.io/`。
+1. Push the code to the `main` branch (repository `zihaoyule.github.io`, public).
+2. Open the repository's Settings -> Pages, choose the `main` branch and `/ (root)` under "Deploy from a branch", then click Save.
+3. Visit `https://zihaoyule.github.io/` after a minute or two.
 
-## 提交作业时需要两个链接
+## Two links to submit for the assignment
 
-- 代码仓库：https://github.com/zihaoyule/zihaoyule.github.io
-- 发布页面：https://zihaoyule.github.io/
+- Repository: https://github.com/zihaoyule/zihaoyule.github.io
+- Published page: https://zihaoyule.github.io/
